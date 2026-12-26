@@ -22,14 +22,14 @@ The example screen also needs NativePHP's UI plugin. Run everything from your ap
 2. Install both plugins:
 
    ```bash
-   composer require hiotech/face-detection:@dev nativephp/mobile-ui
+   composer require hiotech/nativephp-face-detection:@dev nativephp/mobile-ui
    ```
 
 3. Register them:
 
    ```bash
    php artisan vendor:publish --tag=nativephp-plugins-provider   # first time only
-   php artisan native:plugin:register hiotech/face-detection
+   php artisan native:plugin:register hiotech/nativephp-face-detection
    php artisan native:plugin:register nativephp/mobile-ui
    php artisan native:plugin:validate
    ```
@@ -43,6 +43,9 @@ The example screen also needs NativePHP's UI plugin. Run everything from your ap
 
 Run `native:run` again after installing or updating the plugin, because its native code has to be
 compiled into the app.
+
+**This plugin does not work in the Jump app** (`php artisan native:jump`). Jump only contains the native
+code it shipped with, so `FaceDetection::open()` returns `false` there. Use `native:run` instead.
 
 ## Bring up face detection
 
@@ -230,7 +233,8 @@ Here `count` can be 0 (no face, and `faces` is empty) or more than 1.
 
 - **Nothing happens when you tap the button:** check that both plugins appear in
   `php artisan native:plugin:list`, then run `native:run` again.
-- **`open()` always returns `false`:** the app isn't running on a device, or the plugin isn't
-  registered.
+- **`open()` always returns `false`:** you are running the app through Jump, the app isn't running on a
+  device, the plugin isn't registered, or the app hasn't been rebuilt with `native:run` since you
+  installed the plugin.
 - **`camera_unavailable`:** the device has no usable front camera. The iOS Simulator has no camera,
   so use a real iPhone.
