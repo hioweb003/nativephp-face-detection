@@ -1,5 +1,5 @@
 {
-    "name": "hiotech/face-detection",
+    "name": "hiotech/nativephp-face-detection",
     "description": "On-device face detection for NativePHP Mobile (ML Kit on Android, Vision on iOS)",
     "type": "nativephp-plugin",
     "license": "MIT",
