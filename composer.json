@@ -1,0 +1,33 @@
+{
+    "name": "hiotech/face-detection",
+    "description": "On-device face detection for NativePHP Mobile (ML Kit on Android, Vision on iOS)",
+    "type": "nativephp-plugin",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4",
+        "nativephp/mobile": "^4.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "Hiotech\\FaceDetection\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Hiotech\\FaceDetection\\FaceDetectionServiceProvider"
+            ],
+            "aliases": {
+                "FaceDetection": "Hiotech\\FaceDetection\\Facades\\FaceDetection"
+            }
+        },
+        "nativephp": {
+            "manifest": "nativephp.json"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require-dev": {
+        "laravel/framework": "^13.0"
+    }
+}

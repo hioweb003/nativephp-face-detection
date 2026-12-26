@@ -1,0 +1,41 @@
+{
+    "namespace": "FaceDetection",
+    "bridge_functions": [
+        {
+            "name": "FaceDetection.Detect",
+            "ios": "FaceDetectionFunctions.Detect",
+            "android": "com.hiotechnologies.plugins.facedetection.FaceDetectionFunctions.Detect"
+        },
+        {
+            "name": "FaceDetection.Open",
+            "ios": "FaceDetectionFunctions.Open",
+            "android": "com.hiotechnologies.plugins.facedetection.FaceDetectionFunctions.Open"
+        }
+    ],
+    "events": [
+        "Hiotech\\FaceDetection\\Events\\FacesDetected",
+        "Hiotech\\FaceDetection\\Events\\FaceDetectionFailed",
+        "Hiotech\\FaceDetection\\Events\\FaceDetectionCancelled"
+    ],
+    "ios": {
+        "min_version": "18.2",
+        "info_plist": {
+            "NSCameraUsageDescription": "This app uses the camera to take a photo of your face."
+        }
+    },
+    "android": {
+        "min_version": 26,
+        "permissions": [
+            "android.permission.CAMERA"
+        ],
+        "dependencies": {
+            "implementation": [
+                "com.google.mlkit:face-detection:16.1.7",
+                "androidx.camera:camera-core:1.4.1",
+                "androidx.camera:camera-camera2:1.4.1",
+                "androidx.camera:camera-lifecycle:1.4.1",
+                "androidx.camera:camera-view:1.4.1"
+            ]
+        }
+    }
+}

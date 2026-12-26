@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 580" role="img" aria-label="Face check screens: ready, camera with oval guide, sending, done and error">
+<rect width="1340" height="580" rx="16" fill="#F1F5F9"/>
+<g transform="translate(30 24)" font-family="system-ui,-apple-system,Roboto,sans-serif" text-anchor="middle"><rect width="240" height="490" rx="32" fill="#0F172A"/><rect x="7" y="7" width="226" height="476" rx="26" fill="#fff"/><rect x="90" y="16" width="60" height="7" rx="3.5" fill="#CBD5E1"/>
+<text x="120" y="54" font-size="12" font-weight="600" fill="#64748B">Face check</text><circle cx="120" cy="180" r="70" fill="#EEF2FF" stroke="#4F46E5" stroke-width="3"/><g transform="translate(120 180)"><g fill="none" stroke="#4F46E5" stroke-width="5" stroke-linecap="round"><path d="M-32-18v-14h14M32-18v-14H18M-32 18v14h14M32 18v14H18M-11-11v7M11-11v7M-12 11q12 10 24 0"/></g></g>
+<text x="120" y="292" font-size="18" font-weight="700" fill="#0F172A">Take a selfie</text>
+<text x="120" y="316" font-size="12.5" fill="#64748B">Find good light and keep</text>
+<text x="120" y="334" font-size="12.5" fill="#64748B">your face uncovered.</text>
+<rect x="24" y="416" width="192" height="42" rx="13" fill="#4F46E5"/><text x="120" y="442" font-size="14" font-weight="600" fill="#fff">Open camera</text>
+<text x="120" y="521" font-size="14" font-weight="600" fill="#334155">1. Ready</text></g>
+<g transform="translate(290 24)" font-family="system-ui,-apple-system,Roboto,sans-serif" text-anchor="middle"><rect width="240" height="490" rx="32" fill="#0F172A"/><clipPath id="s"><rect x="7" y="7" width="226" height="476" rx="26"/></clipPath><g clip-path="url(#s)"><rect x="7" y="7" width="226" height="476" fill="#A8B5C7"/>
+<path d="M30 483c0-120 40-150 90-150s90 30 90 150z" fill="#4F46E5"/><rect x="98" y="285" width="44" height="70" rx="20" fill="#D9A07B"/><ellipse cx="120" cy="222" rx="58" ry="78" fill="#EDB992"/><path d="M60 215c-4-60 25-85 60-85s64 25 60 85c-8-30-20-45-30-50-20 10-60 8-72 2-8 10-14 25-18 48z" fill="#3B2A20"/><g fill="#3B2A20"><circle cx="99" cy="220" r="5"/><circle cx="141" cy="220" r="5"/></g><path d="M102 260q18 12 36 0" fill="none" stroke="#A65B45" stroke-width="4" stroke-linecap="round"/>
+<path fill-rule="evenodd" fill="#0F172A" fill-opacity=".7" d="M7 7h226v476H7zM36 216a84 113 0 1 0 168 0a84 113 0 1 0-168 0z"/><ellipse cx="120" cy="216" rx="84" ry="113" fill="none" stroke="#fff" stroke-width="3"/><path d="M120 103a84 113 0 1 1-84 113" fill="none" stroke="#10B981" stroke-width="6" stroke-linecap="round"/></g>
+<path d="M27 34l12 12M39 34l-12 12" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><text x="120" y="366" font-size="15" font-weight="600" fill="#fff">Perfect, hold still</text><text x="120" y="521" font-size="14" font-weight="600" fill="#334155">2. Camera</text></g>
+<g transform="translate(550 24)" font-family="system-ui,-apple-system,Roboto,sans-serif" text-anchor="middle"><rect width="240" height="490" rx="32" fill="#0F172A"/><rect x="7" y="7" width="226" height="476" rx="26" fill="#fff"/><rect x="90" y="16" width="60" height="7" rx="3.5" fill="#CBD5E1"/>
+<text x="120" y="54" font-size="12" font-weight="600" fill="#64748B">Face check</text><circle cx="120" cy="180" r="70" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="3"/><g transform="translate(120 180)"><circle r="20" fill="none" stroke="#C7D2FE" stroke-width="5"/><path d="M0-20a20 20 0 0 1 20 20" fill="none" stroke="#4F46E5" stroke-width="5" stroke-linecap="round"/></g>
+<text x="120" y="292" font-size="18" font-weight="700" fill="#0F172A">Sending your selfie</text>
+<text x="120" y="316" font-size="12.5" fill="#64748B">This only takes a moment.</text>
+<text x="120" y="521" font-size="14" font-weight="600" fill="#334155">3. Sending</text></g>
+<g transform="translate(810 24)" font-family="system-ui,-apple-system,Roboto,sans-serif" text-anchor="middle"><rect width="240" height="490" rx="32" fill="#0F172A"/><rect x="7" y="7" width="226" height="476" rx="26" fill="#fff"/><rect x="90" y="16" width="60" height="7" rx="3.5" fill="#CBD5E1"/>
+<text x="120" y="54" font-size="12" font-weight="600" fill="#64748B">Face check</text><circle cx="120" cy="180" r="70" fill="#ECFDF5" stroke="#10B981" stroke-width="3"/><g transform="translate(120 180)"><path d="M-26 2l17 17 35-37" fill="none" stroke="#059669" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="120" y="292" font-size="18" font-weight="700" fill="#0F172A">Selfie received</text>
+<text x="120" y="316" font-size="12.5" fill="#64748B">Your selfie was sent</text>
+<text x="120" y="334" font-size="12.5" fill="#64748B">successfully.</text>
+<text x="120" y="521" font-size="14" font-weight="600" fill="#334155">4. Done</text></g>
+<g transform="translate(1070 24)" font-family="system-ui,-apple-system,Roboto,sans-serif" text-anchor="middle"><rect width="240" height="490" rx="32" fill="#0F172A"/><rect x="7" y="7" width="226" height="476" rx="26" fill="#fff"/><rect x="90" y="16" width="60" height="7" rx="3.5" fill="#CBD5E1"/>
+<text x="120" y="54" font-size="12" font-weight="600" fill="#64748B">Face check</text><circle cx="120" cy="180" r="70" fill="#FEF2F2" stroke="#EF4444" stroke-width="3"/><g transform="translate(120 180)"><path d="M0-28v34" stroke="#DC2626" stroke-width="8" stroke-linecap="round"/><circle cy="24" r="5" fill="#DC2626"/></g>
+<text x="120" y="292" font-size="18" font-weight="700" fill="#0F172A">Let’s try again</text>
+<text x="120" y="316" font-size="12.5" fill="#64748B">We could not get a clear</text>
+<text x="120" y="334" font-size="12.5" fill="#64748B">photo of your face.</text>
+<rect x="24" y="416" width="192" height="42" rx="13" fill="#4F46E5"/><text x="120" y="442" font-size="14" font-weight="600" fill="#fff">Try again</text>
+<text x="120" y="521" font-size="14" font-weight="600" fill="#334155">5. Error</text></g>
+</svg>
